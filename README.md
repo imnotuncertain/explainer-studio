@@ -14,7 +14,7 @@ The agents run through **Claude Code, on your own login and your own Claude plan
 
 ## Set up
 
-    git clone <address of this repository> explainer-studio
+    git clone https://github.com/imnotuncertain/explainer-studio.git
     cd explainer-studio
     npm ci
     npm run setup    # once: downloads about 10 GB of voice and image models; continues if interrupted
@@ -92,6 +92,10 @@ The mix aims for -14 LUFS with a true peak under -1 dBTP, music about 18 dB belo
 - The viral score is an estimate, never a promise.
 - Read the script and its sources before you approve it. The writer must cite what it claims, but it can still be wrong.
 - YouTube does not pay for mass-produced, templated videos. Your choice of topics, edits to scripts and own angle are what keep a channel on the right side of that.
+
+## Licence
+
+The code of this project is under the MIT licence, see `LICENSE`.
 
 ## Licences of what it uses
 
