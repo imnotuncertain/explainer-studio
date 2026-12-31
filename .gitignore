@@ -1,0 +1,25 @@
+# installed or downloaded
+node_modules/
+models/
+tools/*-env/
+__pycache__/
+
+# yours: videos, reels, voices, uploads, channel name, logs
+data/
+config.local.json
+.env
+.env.*
+!.env.example
+music/*
+!music/README.md
+.claude/
+*.log
+*.mp4
+*.mov
+
+# old style samples
+style-samples/
+reels/samples/
+.hyperframes/
+
+.DS_Store

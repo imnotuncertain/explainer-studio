@@ -1,0 +1,80 @@
+{
+ "licence": "Sonic Pi sample set, Creative Commons 0 (public domain): https://github.com/sonic-pi-net/sonic-pi/tree/dev/etc/samples",
+ "sounds": {
+  "boom": {
+   "file": "misc_cineboom.flac",
+   "hit": true,
+   "use": "cinematic boom with a long tail; the hook or the single biggest turn"
+  },
+  "drop": {
+   "file": "bass_drop_c.flac",
+   "hit": false,
+   "use": "falling bass; something collapses or shrinks"
+  },
+  "thud": {
+   "file": "bass_hit_c.flac",
+   "hit": true,
+   "use": "short deep hit; a fact lands"
+  },
+  "dark-rise": {
+   "file": "ambi_dark_woosh.flac",
+   "hit": false,
+   "use": "slow dark swell; a threat appears"
+  },
+  "swoosh": {
+   "file": "ambi_swoosh.flac",
+   "hit": false,
+   "use": "soft air movement; something really flies past"
+  },
+  "sweep": {
+   "file": "perc_swash.flac",
+   "hit": false,
+   "use": "quick brush; many things scatter"
+  },
+  "ping": {
+   "file": "elec_ping.flac",
+   "hit": true,
+   "use": "small clear ping; one point or place lights up"
+  },
+  "chime": {
+   "file": "elec_chime.flac",
+   "hit": true,
+   "use": "bright chime; a discovery"
+  },
+  "bell": {
+   "file": "perc_bell.flac",
+   "hit": true,
+   "use": "resonant bell; time, a deadline, a decision"
+  },
+  "tick": {
+   "file": "elec_tick.flac",
+   "hit": true,
+   "use": "tiny tick; counting, a clock, precision"
+  },
+  "glass": {
+   "file": "ambi_glass_hum.flac",
+   "hit": false,
+   "use": "glassy shimmer; ice, glass, something fragile"
+  },
+  "choir": {
+   "file": "ambi_choir.flac",
+   "hit": false,
+   "use": "brief choir; awe, enormous scale"
+  },
+  "rewind": {
+   "file": "vinyl_rewind.flac",
+   "hit": false,
+   "use": "tape rewind; going back in time or a correction"
+  },
+  "knock": {
+   "file": "perc_impact1.flac",
+   "hit": true,
+   "use": "hard knock; collision, a door closing"
+  },
+  "crack": {
+   "file": "perc_impact2.flac",
+   "hit": true,
+   "use": "sharp crack; something breaks"
+  }
+ }
+}

@@ -1,0 +1,1 @@
+Music is composed in code. To use a track you hold the rights to, save it here as `mystery`, `tension`, `wonder`, `drive`, `hope` or `calm` (.mp3 or .wav), or `groove` for reels. Your tracks are never added to git.

@@ -1,0 +1,1 @@
+{"name":"explainer-studio-reels","version":"0.1.0","private":true,"type":"module","description":"Instagram reels: motion graphics built with HyperFrames","dependencies":{"hyperframes":"0.10.58"}}

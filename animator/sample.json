@@ -1,0 +1,331 @@
+{
+ "audio": null,
+ "duration": 56,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 4,
+   "shape": {
+    "type": "room"
+   },
+   "layout": "center",
+   "camera": "push",
+   "caption": "This is what room looks like",
+   "stat": null,
+   "source": null,
+   "palette": "ice",
+   "cues": [
+    {
+     "at": 2,
+     "move": "pulse"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "start": 4,
+   "end": 8,
+   "shape": {
+    "type": "columns",
+    "values": [
+     {
+      "label": "2024",
+      "value": 415
+     },
+     {
+      "label": "2030, projected",
+      "value": 945
+     }
+    ]
+   },
+   "layout": "side",
+   "camera": "orbit",
+   "caption": "This is what columns looks like",
+   "stat": null,
+   "source": null,
+   "palette": "ember",
+   "cues": [
+    {
+     "at": 6,
+     "move": "punch"
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "end": 12,
+   "shape": {
+    "type": "line",
+    "values": [
+     {
+      "label": "2020",
+      "value": 3
+     },
+     {
+      "label": "2021",
+      "value": 4
+     },
+     {
+      "label": "2022",
+      "value": 6
+     },
+     {
+      "label": "2023",
+      "value": 11
+     },
+     {
+      "label": "2024",
+      "value": 19
+     }
+    ]
+   },
+   "layout": "side",
+   "camera": "drift",
+   "caption": "This is what line looks like",
+   "stat": null,
+   "source": null,
+   "palette": "ultra",
+   "cues": [
+    {
+     "at": 10,
+     "move": "shake"
+    }
+   ]
+  },
+  {
+   "start": 12,
+   "end": 16,
+   "shape": {
+    "type": "share",
+    "percent": 38
+   },
+   "layout": "side",
+   "camera": "rise",
+   "caption": "This is what share looks like",
+   "stat": null,
+   "source": null,
+   "palette": "reef",
+   "cues": [
+    {
+     "at": 14,
+     "move": "pulse"
+    }
+   ]
+  },
+  {
+   "start": 16,
+   "end": 20,
+   "shape": {
+    "type": "people",
+    "of": 10,
+    "lit": 3
+   },
+   "layout": "side",
+   "camera": "push",
+   "caption": "This is what people looks like",
+   "stat": null,
+   "source": null,
+   "palette": "forest",
+   "cues": [
+    {
+     "at": 18,
+     "move": "punch"
+    }
+   ]
+  },
+  {
+   "start": 20,
+   "end": 24,
+   "shape": {
+    "type": "globe",
+    "markers": [
+     {
+      "lat": 39,
+      "lon": -77.5,
+      "label": "Virginia"
+     },
+     {
+      "lat": 53.3,
+      "lon": -6.3,
+      "label": "Dublin"
+     }
+    ],
+    "link": true
+   },
+   "layout": "side",
+   "camera": "orbit",
+   "caption": "This is what globe looks like",
+   "stat": null,
+   "source": null,
+   "palette": "solar",
+   "cues": [
+    {
+     "at": 22,
+     "move": "shake"
+    }
+   ]
+  },
+  {
+   "start": 24,
+   "end": 28,
+   "shape": {
+    "type": "network"
+   },
+   "layout": "center",
+   "camera": "drift",
+   "caption": "This is what network looks like",
+   "stat": null,
+   "source": null,
+   "palette": "ice",
+   "cues": [
+    {
+     "at": 26,
+     "move": "pulse"
+    }
+   ]
+  },
+  {
+   "start": 28,
+   "end": 32,
+   "shape": {
+    "type": "city"
+   },
+   "layout": "center",
+   "camera": "rise",
+   "caption": "This is what city looks like",
+   "stat": null,
+   "source": null,
+   "palette": "ember",
+   "cues": [
+    {
+     "at": 30,
+     "move": "punch"
+    }
+   ]
+  },
+  {
+   "start": 32,
+   "end": 36,
+   "shape": {
+    "type": "terrain"
+   },
+   "layout": "center",
+   "camera": "push",
+   "caption": "This is what terrain looks like",
+   "stat": null,
+   "source": null,
+   "palette": "ultra",
+   "cues": [
+    {
+     "at": 34,
+     "move": "shake"
+    }
+   ]
+  },
+  {
+   "start": 36,
+   "end": 40,
+   "shape": {
+    "type": "chip"
+   },
+   "layout": "side",
+   "camera": "orbit",
+   "caption": "This is what chip looks like",
+   "stat": null,
+   "source": null,
+   "palette": "reef",
+   "cues": [
+    {
+     "at": 38,
+     "move": "pulse"
+    }
+   ]
+  },
+  {
+   "start": 40,
+   "end": 44,
+   "shape": {
+    "type": "helix"
+   },
+   "layout": "center",
+   "camera": "drift",
+   "caption": "This is what helix looks like",
+   "stat": null,
+   "source": null,
+   "palette": "forest",
+   "cues": [
+    {
+     "at": 42,
+     "move": "punch"
+    }
+   ]
+  },
+  {
+   "start": 44,
+   "end": 48,
+   "shape": {
+    "type": "galaxy"
+   },
+   "layout": "center",
+   "camera": "rise",
+   "caption": "This is what galaxy looks like",
+   "stat": null,
+   "source": null,
+   "palette": "solar",
+   "cues": [
+    {
+     "at": 46,
+     "move": "shake"
+    }
+   ]
+  },
+  {
+   "start": 48,
+   "end": 52,
+   "shape": {
+    "type": "text",
+    "text": "1.5%"
+   },
+   "layout": "center",
+   "camera": "push",
+   "caption": "This is what text looks like",
+   "stat": null,
+   "source": null,
+   "palette": "ice",
+   "cues": [
+    {
+     "at": 50,
+     "move": "pulse"
+    }
+   ]
+  },
+  {
+   "start": 52,
+   "end": 56,
+   "shape": {
+    "type": "draw",
+    "paths": [
+     "M35 25 A15 15 0 1 1 65 25 C65 33 58 36 58 44 H42 C42 36 35 33 35 25 Z",
+     "M43 48 H57 M44 52 H56",
+     "M46 44 L44 28 L50 33 L56 28 L54 44"
+    ],
+    "accent": [
+     2
+    ]
+   },
+   "layout": "side",
+   "camera": "orbit",
+   "caption": "This is what draw looks like",
+   "stat": null,
+   "source": null,
+   "palette": "ember",
+   "cues": [
+    {
+     "at": 54,
+     "move": "punch"
+    }
+   ]
+  }
+ ],
+ "channel": "Channel name"
+}

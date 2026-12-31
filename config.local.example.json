@@ -1,0 +1,12 @@
+{
+  "models": {
+    "scriptwriter": "sonnet"
+  },
+  "voice": {
+    "speaker": "Ryan",
+    "tempo": 1.05
+  },
+  "reel": {
+    "watch": ["instagram:natgeo", "tiktok:nasa"]
+  }
+}

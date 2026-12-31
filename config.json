@@ -1,0 +1,58 @@
+{
+  "port": 4330,
+  "minScore": 60,
+  "trendRegions": [
+    "US",
+    "GB"
+  ],
+  "models": {
+    "scout": "sonnet",
+    "judge": "sonnet",
+    "scriptwriter": "opus",
+    "editor": "opus",
+    "checker": "opus",
+    "animator": "opus",
+    "thumbnail": "sonnet",
+    "reelscout": "sonnet",
+    "designer": "opus",
+    "listener": "opus"
+  },
+  "voice": {
+    "engine": "qwen",
+    "speaker": "Ryan",
+    "style": "An engaging adult documentary narrator. Warm, curious and confident, close to the microphone. Natural rhythm, real emphasis on the surprising words, never salesy.",
+    "tempo": 1.05,
+    "maxPause": 0.55,
+    "temperature": 0.8,
+    "seed": 7,
+    "ending": {
+      "tempo": 0.8,
+      "pause": 0.45,
+      "hold": 1.6
+    }
+  },
+  "renderConcurrency": 4,
+  "sound": {
+    "musicBelow": 18,
+    "duck": 5,
+    "effects": {
+      "soft": 26,
+      "normal": 21,
+      "strong": 15
+    }
+  },
+  "picturesPerMinute": 1.2,
+  "reel": {
+    "tempo": 1.12,
+    "musicBelow": 14,
+    "watch": [
+      "instagram:cleoabram",
+      "instagram:zackdfilms",
+      "instagram:natgeo",
+      "tiktok:cleoabram",
+      "tiktok:hankgreen1",
+      "tiktok:nasa"
+    ],
+    "wordsPerSecond": 3.1
+  }
+}

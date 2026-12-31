@@ -1,0 +1,8 @@
+{
+  "ice":    {"a": "#5cc8ff", "b": "#3d6bff", "hot": "#ffb02e", "glow": "#0a2f66"},
+  "ember":  {"a": "#ff4f6d", "b": "#ff8a2b", "hot": "#ffe14d", "glow": "#5a1020"},
+  "ultra":  {"a": "#a45cff", "b": "#ff4fc3", "hot": "#4df3ff", "glow": "#35106b"},
+  "reef":   {"a": "#12e6c0", "b": "#2690ff", "hot": "#ff6b57", "glow": "#04474f"},
+  "forest": {"a": "#2fe37a", "b": "#c3f53c", "hot": "#ff7a2f", "glow": "#0b4a2a"},
+  "solar":  {"a": "#ffc22e", "b": "#ff5426", "hot": "#5ff0ff", "glow": "#5c2806"}
+}
